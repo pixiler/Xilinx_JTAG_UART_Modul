@@ -1,0 +1,16 @@
+# KiCad: kilit, yedek, otomatik kayit ve kisiye ozel dosyalar
+~*
+*.lck
+*.bak
+*.kicad_prl
+*-backups/
+_autosave-*
+fp-info-cache
+.history/
+
+# Eski taslaklar (referanslari guncel semaya uymaz)
+_yedek/
+
+# Ucuncu taraf datasheet PDF leri depoya girmez
+docs/*.pdf
+docs/*.PDF
