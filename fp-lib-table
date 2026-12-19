@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "JTAG_UART_Modul")(type "KiCad")(uri "${KIPRJMOD}/JTAG_UART_Modul.pretty")(options "")(descr "J1 and J3: silkscreen trimmed at the board edge"))
+)

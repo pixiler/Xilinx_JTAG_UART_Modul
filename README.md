@@ -85,8 +85,10 @@ program_ftdi -write -ftdi FT2232H -serial 000000000001 -vendor "my vendor" -boar
 
 - Layer order: signals and parts, GND plane, +3.3 V plane, signals
 - Smallest track 0.2 mm, smallest clearance 0.15 mm, vias 0.6 mm with 0.3 mm holes
-- The USB data lines are 0.25 mm wide and about 8 mm and 10 mm long, on the top layer over the GND plane. They are **not**
-  routed as an impedance-controlled 90 Ω differential pair.
+- USB pair: top layer over the GND plane, no vias, 10.0 mm and 9.4 mm long. The tracks are 0.35 mm wide where they run
+  apart and 0.27 mm with a 0.23 mm gap where they run together. A 2D field calculation gives about 85 to 98 Ω differential
+  (target 90 Ω ± 15 %). It assumes a 1.6 mm, 4-layer stackup with 0.21 mm of 7628 prepreg (εr 4.4) under the top layer,
+  so order a comparable stackup. Not measured.
 - Resistor and capacitor references are not printed on the board; use the assembly drawing.
 - Gerber files are not included yet.
 
@@ -97,6 +99,7 @@ program_ftdi -write -ftdi FT2232H -serial 000000000001 -vendor "my vendor" -boar
 | `Xilinx_JTAG_UART_Modul.kicad_*` | KiCad 10 project, schematic and PCB |
 | `Xilinx_JTAG_UART_Modul.pdf` | Schematic as PDF |
 | `Xilinx_JTAG_UART_Modul_montaj.pdf` | Assembly drawing |
+| `JTAG_UART_Modul.pretty/` | Footprints for J1 and J3, with the silkscreen trimmed at the board edge |
 | `BOM_v0.2.xlsx` | Bill of materials with part numbers and approximate prices, and the pin connection table |
 
 The notes in the schematic and the BOM are in Turkish.
@@ -111,7 +114,8 @@ You may redistribute and modify this documentation and make products using it un
 WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
 Please see the CERN-OHL-P v2 for applicable conditions.
 
-The symbols and footprints embedded in the design files come from the official KiCad libraries and remain under the
+The symbols and footprints in the design files, and those in `JTAG_UART_Modul.pretty/`, come from or are derived from the
+official KiCad libraries and remain under the
 [KiCad library license](https://www.kicad.org/libraries/license/) (CC BY-SA 4.0 with an exception for designs).
 
 ## Disclaimer
